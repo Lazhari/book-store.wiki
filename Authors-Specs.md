@@ -23,7 +23,7 @@
 }
 ```
 
-# GET /authors/:id
+# GET /api/authors/:id
 
 ## Success Response 
 
